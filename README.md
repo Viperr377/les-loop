@@ -1,4 +1,4 @@
-# les-loop
+# les-loop Maxim
 
 Ik heb zes Game-objecten gemaakt met een naam, genre en prijs. Met `foreach`
 toon ik eerst alle games. Daarna voeg ik `(2027)` toe aan elke naam en verhoog
